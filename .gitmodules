@@ -1,0 +1,18 @@
+[submodule "OS_Lab1"]
+	path = OS_Lab1
+	url = https://github.com/KietNguyen3/OS_Lab1.git
+[submodule "STM32Lab2-Timers"]
+	path = STM32Lab2-Timers
+	url = https://github.com/KietNguyen3/STM32Lab2-Timers.git
+[submodule "STM32Lab3-Buttons"]
+	path = STM32Lab3-Buttons
+	url = https://github.com/KietNguyen3/STM32Lab3-Buttons.git
+[submodule "STM32Lab4-Scheduler"]
+	path = STM32Lab4-Scheduler
+	url = https://github.com/KietNguyen3/STM32Lab4-Scheduler.git
+[submodule "STM32Lab5-UART"]
+	path = STM32Lab5-UART
+	url = https://github.com/KietNguyen3/STM32Lab5-UART.git
+[submodule "STM32Lab1-GPIO"]
+	path = STM32Lab1-GPIO
+	url = https://github.com/KietNguyen3/STM32Lab1-GPIO.git
